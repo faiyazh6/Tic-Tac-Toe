@@ -1,0 +1,47 @@
+@s1 Harry decided to go to the grocery store because he needed to buy tomatoes, potatoes, milk, and chicken to make lunch for his family gathering. 
+@p1 Go to the grocery store (goes to scene 5)
+5
+@p2 Meet up with an old friend (goes to scene 2)
+2
+@s2 On his way to the grocery store, Harry met an old friend from high school, and they decided to grab some coffee and catch up. 
+@p1 Go back to the grocery store (goes to scene 5) 
+5
+@p2 Stay with his friend (goes to scene 3)
+3
+@s3 While about to pay for his coffee, Harry exclaimed “Oh no! I forgot my wallet at home.” So, he had to quickly run back to his home, which was about 20 minutes away from the coffee shop, because he missed the bus by a couple of seconds, and the next one would come in 30 minutes. 
+@p1 Be going to the grocery store (goes to scene 5) 
+5
+@p2 Go back to the coffee shop to see his friend again (goes to scene 4)
+4
+@s4 Harry grabbed his wallet quickly from his house and decided to walk back to the coffee shop, only to see his friend was gone. 
+@p1 Go back to the grocery store (goes to scene 5) 
+5
+@p2 Stay with his friend (goes to scene 3)
+3
+@s5 As he was exhausted and thirsty, Harry decided to buy some water and then decided to walk to the grocery store once again. 
+@p1 Go back home (goes to scene 3) 
+3
+@p2 Stay in the grocery store to buy his ingredients (goes to scene 6)
+6
+@s6 At the grocery store, Harry noticed that every item was on sale except the chicken, which made him realize that he did not have enough money to complete his grocery shopping. 
+@p1 Go back home to get more money (goes to scene 3) 
+3
+@p2 Try to figure out a way to finish his purchase at the store (goes to scene 8)
+8
+@s7 Harry was able to make all the food items properly, and, the guests came on time as well, and Harry got the chance to catch up with his relatives and have a good day with everyone!
+@0
+@s8 He decided to try to bargain with the workers because he did not want to make a second trip back to his home just to grab more money. 
+@p1 Go back home to get more money (goes to scene 3) 
+3
+@p2 Continue bargaining with the workers (goes to scene 9)
+9
+@s9 The workers noticed how tired and exhausted Harry was, so they decided to give him a 15% discount on the chicken, which allowed Harry to complete his groceries. 
+@p1 Go back to the coffee shop to see if his friend is still there (goes to scene 2) 
+2
+@p2 Go home to finish making food for his guests (goes to scene 10)
+10
+@s10 Harry realized that he was running late, and, luckily, the bus came right on time, and he was able to quickly do his groceries and go home on time as well. 
+@p1 Be running home (goes to scene 3) 
+3
+@p2 Be taking the bus which is almost here (goes to scene 7)
+7
